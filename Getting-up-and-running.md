@@ -20,5 +20,6 @@
 * Inside the window that just opened up, follow the instructions and click the **green plus icon** to create a new default configuration.
 * Select **Django Server** from the menu that appears. 
 * On the Right hand side give your config a **name**, and select your Project Interpreter from the dropdown menu. **Apply** and **OK**.
-* Finally.you can run the project by selecting your config name from the dropdown and clicking the green play icon up the top. It should run manage.py and give you a blue link to localhost down the bottom.Click it and your project will open in your default browser. You should see a rocket taking off and information about Django.
+* Finally.you can run the project by selecting your config name from the dropdown and clicking the green play icon up the top. It should run manage.py and give you a blue link to localhost down the bottom.
+* Click the link and your project will open in your default browser. You should see a rocket taking off and information about Django.
 * Profit?
