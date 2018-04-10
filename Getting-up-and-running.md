@@ -1,5 +1,6 @@
 ### Virtual Environment setup
 * Create a JetBrains Account with your student email, once done verify and then apply for the student license. Once all done download the full version of Pycharm
+* While waiting for the download, go to python website and download that as well.
 * With PyCharm installed, open it. You should get a small splash window with options on the right hand side.
 * First, we need to set up a new virtual environment. In the dropdown box on the bottom right, go to **Configure->Settings->Project Interpreter**
 * Click on the little gear icon and select **Add Local**
